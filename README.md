@@ -11,6 +11,14 @@ Reference architectures for running AI agents with [Infisical Agent Vault](https
 | [`telegram-agents/openclaw`](telegram-agents/openclaw) | An OpenClaw assistant you message on Telegram, on a DigitalOcean Droplet. |
 | [`telegram-agents/hermes`](telegram-agents/hermes) | A Hermes Agent you message on Telegram, on a DigitalOcean Droplet. |
 
+## Cookbooks
+
+Cookbooks are opinionated, step-by-step builds. Every service, instance size, and command is chosen for you: follow the steps and you end up with the same setup.
+
+| Cookbook | What you build |
+| --- | --- |
+| [`cookbooks/claude-code-dev-box`](cookbooks/claude-code-dev-box) | Claude Code on an always-on EC2 dev box you reach over Tailscale from your laptop or phone, with GitHub, Jira, and an optional Slack bot brokered through an Agent Vault proxy on its own instance. |
+
 ## License
 
 MIT

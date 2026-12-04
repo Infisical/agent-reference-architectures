@@ -1,0 +1,7 @@
+export INFISICAL_UNIVERSAL_AUTH_CLIENT_ID=<client-id>
+export INFISICAL_UNIVERSAL_AUTH_CLIENT_SECRET=<client-secret>
+export INFISICAL_AGENT_VAULT_PROJECT_ID=<project-id>
+export INFISICAL_AGENT_VAULT_ACCESS_BUNDLE=claude-box
+export INFISICAL_AGENT_VAULT_PROXY_ADDRESS=<proxy-tailnet-ip>:17323
+export GH_TOKEN=ghp_agentvaultplaceholder000000000000000
+alias claude='infisical agent-vault run -- claude'

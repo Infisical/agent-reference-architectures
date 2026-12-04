@@ -1,0 +1,13 @@
+[Unit]
+Description=Infisical Agent Vault proxy
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/infisical/agent-vault-proxy.env
+ExecStart=/usr/bin/infisical agent-vault proxy --domain https://app.infisical.com
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
