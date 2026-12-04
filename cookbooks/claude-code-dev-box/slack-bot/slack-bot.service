@@ -1,0 +1,16 @@
+[Unit]
+Description=Slack bot for Claude Code
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/slack-bot
+EnvironmentFile=/home/ubuntu/slack-bot/agent-vault.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/infisical agent-vault run --access-bundle claude-box-bot --no-skills -- /home/ubuntu/slack-bot/.venv/bin/python /home/ubuntu/slack-bot/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
